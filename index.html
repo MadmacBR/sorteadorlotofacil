@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sorteador Lotofácil — Weather Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Weather Dashboard</h1>
+
+    <div class="search">
+      <input id="city-input" placeholder="Digite uma cidade (ex: São Paulo)" />
+      <button id="search-btn">Buscar</button>
+      <button id="loc-btn" title="Usar localização atual">Minha localização</button>
+    </div>
+
+    <div id="message" class="message"></div>
+
+    <section id="current" class="card hidden">
+      <h2 id="location-name">—</h2>
+      <div class="current-grid">
+        <div>
+          <div class="large" id="temp">--°C</div>
+          <div id="desc">—</div>
+        </div>
+        <div class="details">
+          <div>Vento: <span id="wind">— m/s</span></div>
+          <div>Direção: <span id="wind-dir">—</span></div>
+          <div>Humidade: <span id="humidity">—%</span></div>
+          <div>Pressão: <span id="pressure">— hPa</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hourly" class="card hidden">
+      <h3>Previsão horária (próximas 24h)</h3>
+      <div id="hourly-list" class="hourly-list"></div>
+    </section>
+
+    <footer>
+      Fonte de dados: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo (API pública, sem chave)</a>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
